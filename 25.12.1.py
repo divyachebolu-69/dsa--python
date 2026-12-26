@@ -9,4 +9,4 @@ def pair_sum(arr, target):
         else:
             r -= 1
     return None
-print(pair_sum([1, 3, 4, 6, 8, 11], 10))   # (4, 6)
+print(pair_sum([1, 3, 4, 6, 8, 11], 10))  
